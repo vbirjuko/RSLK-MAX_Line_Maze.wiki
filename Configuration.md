@@ -1,5 +1,32 @@
 В процессе написания....
 
+В конфигурационном меню возможно изменить многие конфигурационные параметры. Изменения происходят в ОЗУ. При выполнении команды Save&Exit данные из ОЗУ сохраняются в EEPROM, поэтому эти данные становятся доступными и при следующих включениях робота.
+
+# Хардварные параметры
+### SensorOffs
+Расстояние в миллиметрах от оси колёс до линейки сенсора линии. Это расстояние робот проходит после того как сенсор зафиксировал тупик, поворот, перекрёсток, чтобы встать ровно над ним перед совершением поворота. У моего  робота 50 мм.
+
+### Voltage Cal
+Поправочный коэффициент при измерении напряжения батареи. Если делитель ровно 1/4 (у меня 390кОм и 130кОм) то значение должно быть 100.
+
+## Сенсор линии
+### Threshold
+Порог между белым и черным в микросекундах. Для меня 400-800 в зависимости от уровня внешнего освещения. К сожалению, у этого робота нет вычитания паразитной засветки. Для этого нужны аналоговые сенсоры, подключенные к АЦП и возможность включать и выключать подсветку.
+
+### IR level
+Уровень подсветки от 1 до 31.
+
+## Сенсор цвета
+### Color red, Color green, Color blue
+Коэффициенты масштабирования соответствующих каналов цвета. 1024 равно единице. Так как после считывания число умножается на этот коэффициент и делится на 1024. Для моих сенсоров понадобилось чуть ослабить красный канал до 970 и усилит синий до 1200 для tcs34725. А для VEML6040 ослабить красный до 780.
+
+### Color thre
+Порог чувствительности. Если уровень освещенности сенсора ниже - цвет чёрный.
+
+### Color sat
+Порог насыщенности цвета (инверсный). У меня 400-450.
+
+
       {"Edit path       ", &edit_path,            execute},
       {"PathLength xxxxx", &data.pathlength,      decimal},
       {"Loop Num   xxxxx", &data.loop,            decimal},
@@ -8,8 +35,6 @@
       {"StartPoint xxxxx", &data.green_cell_nr,   decimal},
       {"End Point  xxxxx", &data.red_cell_nr,     decimal},
       {"Save&Exit       ", 0,                     none},
-      {"Threshold  xxxxx", &data.threshold,       decimal},
-      {"IR level   xxxxx", &data.ir_led_level,    decimal},
       {"On Way     xxxxx", &data.on_way,          decimal},
       {"MAX motor  xxxxx", &data.maxmotor,        decimal},
       {"MAX speed  xxxxx", &data.maxspeed,        decimal},
@@ -20,14 +45,8 @@
       {"K*de/dt    xxxxx", &data.k_diff,          decimal},
       {"Sigma div  xxxxx", &data.div_sigma,       decimal},
       {"Left Hand  xxxxx", &data.lefthand,        decimal},
-      {"Color red  xxxxx", &data.color_red_thr,   decimal},
-      {"Color greenxxxxx", &data.color_green_thr, decimal},
-      {"Color blue xxxxx", &data.color_blue_thr,  decimal},
-      {"Color thre xxxxx", &data.color_threshold, decimal},
-      {"Color sat  xxxxx", &data.color_saturation,decimal},
       {"DstToleran xxxxx", &data.tolerance,     decimal},
       {"Guard Dist xxxxx", &data.guarddist,     decimal},
-      {"SensorOffs xxxxx", &data.sensor_offset,   decimal},
       {"IgnoreErrorxxxxx", &data.ignore_coordinate_error, decimal},
       {"Brake Path xxxxx", &data.brake_path,      decimal},
       {"MotorKprop xxxxx", &data.motor_Kprop,     decimal},
@@ -38,7 +57,4 @@
       {"Step cost  xxxxx", &data.stepcost,            decimal},
       {"Str Accel  xxxxx", &data.str_accel,           decimal},
       {"Cell step  xxxxx", &data.p_step,              decimal},
-      {"Voltage Calxxxxx", &data.volt_calibr,     decimal},
       {"LowBat Lvl xxxxx", &data.low_battery_level, decimal},
-      {"Edit path       ", &edit_path,            execute},
-      {"Save&Exit       ", 0,                     none}

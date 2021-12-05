@@ -12,7 +12,7 @@
 * [Color Sens. Test](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki#color-sens-test)
 * [Bump Sensor Test](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki#bump-sensor-test)
 * [Motor test](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki#motor-test)
-* [Tachometer test](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki#tachometr-test)
+* [Tachometer test](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki#tachometer-test)
 * [Free Run](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki#free-run)
 
 

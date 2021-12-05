@@ -2,18 +2,18 @@
 Этот проект предназначен для изготовления робота участвующего в соревнованиях по решению ортогонального лабиринта из линий. С одним из вариантов правил соревнований можно ознакомиться по ссылке [Правила соревнований TSI](https://robotic.tsi.lv/robotic/rules/labyrinth?lang=ru). Проход роботом лабиринта выполняется по алгоритму Люка-Тремо. После изучения лабиринта возможно расчитать кратчайший путь по алгоритму Дейкстры.
 
 По включении на дисплее отображается меню с возможностью выбора действия:
-* Solve Maze
-* Explore Maze
-* Map Draw
-* Search Short Way
-* Configure
-* Battery Voltage
-* Reflectance Test
-* Color Sens. Test
-* Bump Sensor Test
-* Motor test
-* Tachometer test
-* Free Run
+* [Solve Maze](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki#solve-maze)
+* [Explore Maze](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki#explore-maze)
+* [Map Draw](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki#map-draw)
+* [Search Short Way](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki#search-short-way)
+* [Configure](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki#configure)
+* [Battery Voltage](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki#battery-voltage)
+* [Reflectance Test](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki#reflectance-test)
+* [Color Sens. Test](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki#color-sens-test)
+* [Bump Sensor Test](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki#bump-sensor-test)
+* [Motor test](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki#motor-test)
+* [Tachometer test](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki#tachometr-test)
+* [Free Run](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki#free-run)
 
 
 ***

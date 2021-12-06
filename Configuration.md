@@ -18,13 +18,25 @@
 
 ## Сенсор цвета
 ### Color red, Color green, Color blue
-Коэффициенты масштабирования соответствующих каналов цвета. 1024 равно единице. Так как после считывания число умножается на этот коэффициент и делится на 1024. Для моих сенсоров понадобилось чуть ослабить красный канал до 970 и усилит синий до 1200 для tcs34725. А для VEML6040 ослабить красный до 780.
+Коэффициенты масштабирования соответствующих каналов цвета. 1024 равно единице. Так как после считывания число умножается на этот коэффициент и делится на 1024. Для моих сенсоров понадобилось чуть ослабить красный канал до 970 и усилить синий до 1200 для tcs34725. А для VEML6040 ослабить красный до 780.
 
 ### Color thre
 Порог чувствительности. Если уровень освещенности сенсора ниже - цвет чёрный.
 
 ### Color sat
 Порог насыщенности цвета (инверсный). У меня 400-450.
+
+## Мотор
+      {"MotorKprop xxxxx", &data.motor_Kprop,     decimal},
+      {"MotorKint  xxxxx", &data.motor_Kint,      decimal},
+      {"MAX motor  xxxxx", &data.maxmotor,        decimal},
+      {"MAX speed  xxxxx", &data.maxspeed,        decimal},
+      {"MIN speed  xxxxx", &data.minspeed,        decimal},
+      {"Turn speed xxxxx", &data.turnspeed,       decimal},
+      {"Accelerat  xxxxx", &data.acceleration,    decimal},
+      {"K*error    xxxxx", &data.k_error,         decimal},
+      {"K*de/dt    xxxxx", &data.k_diff,          decimal},
+      {"Sigma div  xxxxx", &data.div_sigma,       decimal},
 
 
       {"Edit path       ", &edit_path,            execute},
@@ -36,21 +48,11 @@
       {"End Point  xxxxx", &data.red_cell_nr,     decimal},
       {"Save&Exit       ", 0,                     none},
       {"On Way     xxxxx", &data.on_way,          decimal},
-      {"MAX motor  xxxxx", &data.maxmotor,        decimal},
-      {"MAX speed  xxxxx", &data.maxspeed,        decimal},
-      {"MIN speed  xxxxx", &data.minspeed,        decimal},
-      {"Turn speed xxxxx", &data.turnspeed,       decimal},
-      {"Accelerat  xxxxx", &data.acceleration,    decimal},
-      {"K*error    xxxxx", &data.k_error,         decimal},
-      {"K*de/dt    xxxxx", &data.k_diff,          decimal},
-      {"Sigma div  xxxxx", &data.div_sigma,       decimal},
       {"Left Hand  xxxxx", &data.lefthand,        decimal},
       {"DstToleran xxxxx", &data.tolerance,     decimal},
       {"Guard Dist xxxxx", &data.guarddist,     decimal},
       {"IgnoreErrorxxxxx", &data.ignore_coordinate_error, decimal},
       {"Brake Path xxxxx", &data.brake_path,      decimal},
-      {"MotorKprop xxxxx", &data.motor_Kprop,     decimal},
-      {"MotorKint  xxxxx", &data.motor_Kint,      decimal},
       {"TimeToRun  xxxxx", &data.timetorun,     decimal},
       {"Turn cost  xxxxx", &data.turncost,      decimal},
       {"Cross cost xxxxx", &data.crosscost,     decimal},

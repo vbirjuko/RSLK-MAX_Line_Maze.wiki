@@ -113,46 +113,48 @@
 
 ### Переменные конфигурации 
 Имеют то же самое назначение, как и переменные в разделе Configuration.
-* Threshold
-* MAXspeed
-* MINspeed
-* MAXmotor
-* TurnSpeed
-* Accelerat
-* K*error
-* K*de/dt
-* Kintegral
-* MotorKprop
-* MotorKint
-* OnWay
-* RunNumber
-* PathLength
-* MapSize
-* StartPoint
-* EndPoint
-* IRlevel
-* LeftHand
-* ColorRed
-* ColorGreen
-* ColorBlue
-* ColorThr
-* DstToleran
-* GuardDist
-* SensorOffs
-* IgnoreError
-* BrakePath
-* TimeToRun
-* TurnCost
-* CrossCost
+* [Threshold](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#threshold)
+* [MAXspeed](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#max-speed)
+* [MINspeed](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#min-speed)
+* [MAXmotor](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#max-motor)
+* [TurnSpeed](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#turn-speed)
+* [Accelerat](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#accelerat)
+* [K*error](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#kerror)
+* [K*de/dt](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#kdedt)
+* [Kintegral](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#kintegral)
+* [MotorKprop](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#motorkprop)
+* [MotorKint](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#motorkint)
+* [OnWay](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#on-way)
+* [RunNumber](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#runnumber)
+* [PathLength](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#pathlength)
+* [MapSize](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#map-size)
+* [StartPoint](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#startpoint)
+* [EndPoint](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#end-point)
+* [IRlevel](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#ir-level)
+* [LeftHand](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#left-hand)
+* [ColorRed](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#color-red-color-green-color-blue)
+* [ColorGreen](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#color-red-color-green-color-blue)
+* [ColorBlue](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#color-red-color-green-color-blue)
+* [ColorThr](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#color-thre)
+* [DstToleran](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#dsttoleran)
+* [GuardDist](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#guard-dist)
+* [SensorOffs](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#sensoroffs)
+* [IgnoreError](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#ignoreerror)
+* [BrakePath](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#brake-path)
+* [TimeToRun](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#timetorun)
+* [TurnCost](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#turn-cost)
+* [CrossCost](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#cross-cost)
+* [Volt_calibr](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#voltage-cal)
+* [Bat_low_lvl](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#lowbat-lvl)
 * StepCost
 * StrAccel
 * CellStep
-* Volt_calibr
-* Bat_low_lvl
-* Length_tab
-
+* [ColorSat](https://github.com/vbirjuko/RSLK-MAX_Line_Maze/wiki/Configuration#color-sat)
 ### Watermark
 Переменная показывающая сколько вызовов записи в лог произошло, пока производилась запись в EEPROM предыдущего буфера.
 
 ### map
 Адрес карты в памяти робота.
+
+### Length_tab
+Адрес таблицы расстояний в памяти
